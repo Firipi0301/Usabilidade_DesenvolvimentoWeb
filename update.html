@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Editar Usuário</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Editar Usuário</h1>
+  <form onsubmit="updateUser(nome.value, email.value); return false;">
+    <input type="text" id="nome" placeholder="Nome" required>
+    <input type="email" id="email" placeholder="Email" required>
+    <button type="submit" class="btn-edit">Atualizar</button>
+  </form>
+  <script src="script.js"></script>
+  <script>
+    let index = localStorage.getItem("editIndex");
+    if(index !== null) {
+      let user = usuarios[index];
+      document.getElementById("nome").value = user.nome;
+      document.getElementById("email").value = user.email;
+    }
+  </script>
+</body>
+</html>

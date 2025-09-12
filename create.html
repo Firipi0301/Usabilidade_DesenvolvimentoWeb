@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Adicionar Usuário</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Adicionar Usuário</h1>
+  <form onsubmit="createUser(nome.value, email.value); return false;">
+    <input type="text" id="nome" placeholder="Nome" required>
+    <input type="email" id="email" placeholder="Email" required>
+    <button type="submit" class="btn-add">Salvar</button>
+  </form>
+</body>
+<script src="script.js"></script>
+</html>
